@@ -44,6 +44,10 @@ module Datacite
       #   @return [String, nil] an IETF BCP 47, ISO 639-1 language code identifying the language.
       text_node :language, '@xml:lang', default_value: nil
 
+      # @!attribute [rw] classification_code
+      #   @return [String, nil] the classification code used for the subject term in the subject scheme.
+      text_node :classification_code, '@classificationCode', default_value: nil
+
       # @!attribute [rw] value
       #   @return [String] the subject itself.
       text_node :value, 'text()'

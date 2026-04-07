@@ -107,6 +107,9 @@ module Datacite
       # @!parse REQUIRES = Requires
       new :REQUIRES, 'Requires'
 
+      # @!parse IS_PUBLISHED_IN = IsPublishedIn
+      new :IS_PUBLISHED_IN, 'IsPublishedIn'
+
     end
 
     # Controlled list of related identifier types.

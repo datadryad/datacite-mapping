@@ -13,6 +13,7 @@ require 'datacite/mapping/alternate_identifier'
 require 'datacite/mapping/rights'
 require 'datacite/mapping/geo_location'
 require 'datacite/mapping/read_only_nodes'
+require 'datacite/mapping/related_item'
 
 module Datacite
   module Mapping
@@ -76,6 +77,7 @@ module Datacite
         self.resource_type = resource_type
         self.alternate_identifiers = alternate_identifiers
         self.related_identifiers = related_identifiers
+        self.related_items = related_items
         self.sizes = sizes
         self.formats = formats
         self.version = version
@@ -150,6 +152,10 @@ module Datacite
 
       def related_identifiers=(value)
         @related_identifiers = value || []
+      end
+
+      def related_items=(value)
+        @related_items = value || []
       end
 
       def sizes=(value)
@@ -233,6 +239,10 @@ module Datacite
       #   @return [Array<RelatedIdentifier>] identifiers of related resources.
       array_node :related_identifiers, 'relatedIdentifiers', 'relatedIdentifier', class: RelatedIdentifier, default_value: []
 
+      # @!attribute [rw] related_items
+      #   @return [Array<RelatedItems>] descriptions of related resources.
+      array_node :related_items, 'relatedItems', 'relatedItem', class: RelatedItem, default_value: []
+
       # @!attribute [rw] sizes
       #   @return [Array<String>] unstructured size information about the resource.
       array_node :sizes, 'sizes', 'size', class: String, default_value: []
@@ -304,6 +314,8 @@ module Datacite
       use_mapping :datacite_3
 
       read_only_array_node :funding_references, 'fundingReferences', 'fundingReference', class: FundingReference, default_value: [], warn_reason: '<fundingReferences/> not supported in Datacite 3'
+
+      read_only_array_node :related_items, 'relatedItems', 'relatedItem', class: RelatedItem, default_value: [], warn_reason: '<relatedItems/> not supported in Datacite 3'
 
       fallback_mapping :datacite_3, :_default
     end

@@ -10,8 +10,23 @@ module Datacite
       # @!parse AUDIOVISUAL = Audiovisual
       new :AUDIOVISUAL, 'Audiovisual'
 
+      # @!parse BOOK = Book
+      new :BOOK, 'Book'
+
+      # @!parse BOOK_CHAPTER = BookChapter
+      new :BOOK_CHAPTER, 'BookChapter'
+
       # @!parse COLLECTION = Collection
       new :COLLECTION, 'Collection'
+
+      # @!parse COMPUTATIONAL_NOTEBOOK = ComputationalNotebook
+      new :COMPUTATIONAL_NOTEBOOK, 'ComputationalNotebook'
+
+      # @!parse CONFERENCE_PAPER = ConferencePaper
+      new :CONFERENCE_PAPER, 'ConferencePaper'
+
+      # @!parse CONFERENCE_PROCEEDING = ConferenceProceeding
+      new :CONFERENCE_PROCEEDING, 'ConferenceProceeding'
 
       # @!parse DATASET = Dataset
       new :DATASET, 'Dataset'
@@ -19,11 +34,20 @@ module Datacite
       # @!parse DATA_PAPER = DataPaper
       new :DATA_PAPER, 'DataPaper'
 
+      # @!parse DISSERTATION = Dissertation
+      new :DISSERTATION, 'Dissertation'
+
       # @!parse EVENT = Event
       new :EVENT, 'Event'
 
       # @!parse IMAGE = Image
       new :IMAGE, 'Image'
+
+      # @!parse JOURNAL = Journal
+      new :JOURNAL, 'Journal'
+
+      # @!parse JOURNAL_ARTICLE = JournalArticle
+      new :JOURNAL_ARTICLE, 'JournalArticle'
 
       # @!parse INTERACTIVE_RESOURCE = InteractiveResource
       new :INTERACTIVE_RESOURCE, 'InteractiveResource'
@@ -31,8 +55,20 @@ module Datacite
       # @!parse MODEL = Model
       new :MODEL, 'Model'
 
+      # @!parse OUTPUT_MANAGEMENT_PLAN = OutputManagementPlan
+      new :OUTPUT_MANAGEMENT_PLAN, 'OutputManagementPlan'
+
+      # @!parse PEER_REVIEW = PeerReview
+      new :PEER_REVIEW, 'PeerReview'
+
       # @!parse PHYSICAL_OBJECT = PhysicalObject
       new :PHYSICAL_OBJECT, 'PhysicalObject'
+
+      # @!parse PREPRINT = Preprint
+      new :PREPRINT, 'Preprint'
+
+      # @!parse REPORT = Report
+      new :REPORT, 'Report'
 
       # @!parse SERVICE = Service
       new :SERVICE, 'Service'
@@ -42,6 +78,9 @@ module Datacite
 
       # @!parse SOUND = Sound
       new :SOUND, 'Sound'
+
+      # @!parse STANDARD = Standard
+      new :STANDARD, 'Standard'
 
       # @!parse TEXT = Text
       new :TEXT, 'Text'
