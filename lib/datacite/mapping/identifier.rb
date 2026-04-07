@@ -38,7 +38,7 @@ module Datacite
       # @param new_value [String]
       #   the identifier type (always 'DOI')
       def identifier_type=(new_value)
-        raise ArgumentError, "Identifier type '#{new_value}' must be 'DOI'" unless DOI == new_value
+        raise ArgumentError, "Identifier type '#{new_value}' must be 'DOI'" unless new_value == DOI
 
         @identifier_type = new_value
       end
@@ -68,12 +68,12 @@ module Datacite
     class IdentifierNode < XML::Mapping::ObjectNode
       include EmptyNodeUtils
       def xml_to_obj(_obj, xml)
-        return super if (element = has_element?(xml)) && not_empty(element)
+        super if (element = element?(xml)) && not_empty(element)
       end
 
       private
 
-      def has_element?(xml) # rubocop:disable Naming/PredicateName
+      def element?(xml)
         @path.first(xml)
       rescue XML::XXPathError
         false

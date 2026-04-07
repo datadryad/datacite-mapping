@@ -43,15 +43,15 @@ module Datacite
       # #   @return [Array<GeoLocationPoint>] an array of points defining the polygon area.
       array_node :points, 'polygonPoint',
                  default_value: [],
-                 marshaller: (proc { |xml, value| marshal_point(xml, value) }),
-                 unmarshaller: (proc { |xml| unmarshal_point(xml) })
+                 marshaller: proc { |xml, value| marshal_point(xml, value) },
+                 unmarshaller: proc { |xml| unmarshal_point(xml) }
 
       # # @!attribute [rw] in_polygon_point
       # #   @return [InPolygonPoint] a point within the target polygon
       object_node :in_polygon_point, 'inPolygonPoint',
                   default_value: nil,
-                  marshaller: (proc { |xml, value| marshal_point(xml, value) }),
-                  unmarshaller: (proc { |xml| unmarshal_point(xml) })
+                  marshaller: proc { |xml, value| marshal_point(xml, value) },
+                  unmarshaller: proc { |xml| unmarshal_point(xml) }
 
       use_mapping :datacite_3
 
