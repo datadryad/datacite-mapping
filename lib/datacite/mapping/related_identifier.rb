@@ -116,6 +116,12 @@ module Datacite
       # @!parse COLLECTS = Collects
       new :COLLECTS, 'Collects'
 
+      # @!parse HAS_TRANSLATION = HasTranslation
+      new :HAS_TRANSLATION, 'HasTranslation'
+
+      # @!parse IS_TRANSLATION_OF = IsTranslationOf
+      new :IS_TRANSLATION_OF, 'IsTranslationOf'
+
     end
 
     # Controlled list of related identifier types.
@@ -128,6 +134,9 @@ module Datacite
 
       # @!parse BIBCODE = bibcode
       new :BIBCODE, 'bibcode'
+
+      # @!parse CSTR = CSTR
+      new :CSTR, 'CSTR'
 
       # @!parse DOI = DOI
       new :DOI, 'DOI'
@@ -161,6 +170,9 @@ module Datacite
 
       # @!parse PURL = PURL
       new :PURL, 'PURL'
+
+      # @!parse RRID = RRID
+      new :RRID, 'RRID'
 
       # @!parse UPC = UPC
       new :UPC, 'UPC'

@@ -10,6 +10,9 @@ module Datacite
       # @!parse AUDIOVISUAL = Audiovisual
       new :AUDIOVISUAL, 'Audiovisual'
 
+      # @!parse AWARD = Award
+      new :AWARD, 'Award'
+
       # @!parse BOOK = Book
       new :BOOK, 'Book'
 
@@ -69,6 +72,9 @@ module Datacite
 
       # @!parse PREPRINT = Preprint
       new :PREPRINT, 'Preprint'
+
+      # @!parse PROJECT = Project
+      new :PROJECT, 'Project'
 
       # @!parse REPORT = Report
       new :REPORT, 'Report'

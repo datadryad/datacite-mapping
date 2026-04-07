@@ -21,6 +21,9 @@ module Datacite
       # @!parse COLLECTED = Collected
       new :COLLECTED, 'Collected'
 
+      # @!parse COVERAGE = Coverage
+      new :COVERAGE, 'Coverage'
+
       # @!parse CREATED = Created
       new :CREATED, 'Created'
 
