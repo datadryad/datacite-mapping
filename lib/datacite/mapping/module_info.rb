@@ -6,9 +6,9 @@ module Datacite
     NAME = 'datacite-mapping'
 
     # The version of this gem
-    VERSION = '0.5.0'
+    VERSION = '0.6.0'
 
     # The copyright notice for this gem
-    COPYRIGHT = 'Copyright (c) 2022 The Regents of the University of California'
+    COPYRIGHT = 'Copyright (c) 2026 Dryad'
   end
 end

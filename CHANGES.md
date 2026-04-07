@@ -1,4 +1,11 @@
-## 0.5.0 (12 November 2019)
+## 0.6.0 (7 April 2026)
+- Update to Ruby 3.3.7
+- Datacite 4.7 support:
+  - Added the new elements and attributes introduced in DataCite 4.4, 4.5, 4.6, and 4.7.
+  - Reading from XML still supports any version of the DataCite schema from 3.0 through 4.7.
+
+
+## 0.5.0 (14 March 2023)
 - Update to Ruby 3.0.4
 - Update to Rubocop 0.93
 
