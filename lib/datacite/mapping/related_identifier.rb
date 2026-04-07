@@ -110,6 +110,12 @@ module Datacite
       # @!parse IS_PUBLISHED_IN = IsPublishedIn
       new :IS_PUBLISHED_IN, 'IsPublishedIn'
 
+      # @!parse IS_COLLECTED_BY = IsCollectedBy
+      new :IS_COLLECTED_BY, 'IsCollectedBy'
+
+      # @!parse COLLECTS = Collects
+      new :COLLECTS, 'Collects'
+
     end
 
     # Controlled list of related identifier types.

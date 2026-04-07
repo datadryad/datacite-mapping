@@ -43,6 +43,9 @@ module Datacite
       # @!parse IMAGE = Image
       new :IMAGE, 'Image'
 
+      # @!parse INSTRUMENT = Instrument
+      new :INSTRUMENT, 'Instrument'
+
       # @!parse JOURNAL = Journal
       new :JOURNAL, 'Journal'
 
@@ -81,6 +84,9 @@ module Datacite
 
       # @!parse STANDARD = Standard
       new :STANDARD, 'Standard'
+
+      # @!parse STUDY_REGISTRATION = StudyRegistration
+      new :STUDY_REGISTRATION, 'StudyRegistration'
 
       # @!parse TEXT = Text
       new :TEXT, 'Text'
