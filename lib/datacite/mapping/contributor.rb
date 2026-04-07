@@ -70,6 +70,9 @@ module Datacite
       # @!parse SUPERVISOR = Supervisor
       new :SUPERVISOR, 'Supervisor'
 
+      # @!parse TRANSLATOR = Translator
+      new :TRANSLATOR, 'Translator'
+
       # @!parse WORK_PACKAGE_LEADER = WorkPackageLeader
       new :WORK_PACKAGE_LEADER, 'WorkPackageLeader'
 

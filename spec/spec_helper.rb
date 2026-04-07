@@ -12,7 +12,7 @@ if ENV['COVERAGE']
     add_filter '/spec/'
     SimpleCov.formatter = SimpleCov::Formatter::MultiFormatter[
       SimpleCov::Formatter::HTMLFormatter,
-      SimpleCov::Formatter::Console,
+      SimpleCov::Formatter::Console
     ]
   end
 end
