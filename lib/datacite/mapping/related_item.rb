@@ -103,11 +103,13 @@ module Datacite
 
       # Initializes a new {RelatedItem}.
       # @param relation_type [RelationType] the relationship of the {Resource} to the related resource. Cannot be nil.
+      # @param relation_type_information [String] additional information about the selected [RelationType], if appropriate.
       # @param value [String] the identifier value. Cannot be nil.
       # @param identifier_type [RelatedItemType] the type of the related identifier. Cannot be nil.
-      def initialize(relation_type:, related_item_type:, related_item_identifier:, creators:, titles:, publication_year:, volume:, issue:, number:, first_page:, last_page:, edition:, publisher:, contributors: [])
+      def initialize(relation_type:, related_item_type:, titles:, relation_type_information: nil, related_item_identifier: nil, creators: [], publication_year: nil, volume: nil, issue: nil, number: nil, first_page: nil, last_page: nil, edition: nil, publisher: nil, contributors: [])
         self.relation_type = relation_type
         self.related_item_type = related_item_type
+        self.relation_type_information = relation_type_information
         self.related_item_identifier = related_item_identifier
         self.creators = creators
         self.titles = titles
@@ -169,6 +171,10 @@ module Datacite
       # @!attribute [rw] relation_type
       #   @return [RelationType] the relationship of the {Resource} to the related resource. Cannot be nil.
       typesafe_enum_node :relation_type, '@relationType', class: RelationType
+
+      # @!attribute [rw] relation_type_information
+      #   @return [String, nil] Additional information about the selected relationType, if appropriate. Recommended for use with the relationType Other.
+      text_node :relation_type_information, '@rrelationTypeInformation', default_value: nil
 
       # @!attribute [rw] related_item_identifier
       #   @return [RelatedItemIdentifier, nil] the related item identifier

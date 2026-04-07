@@ -70,8 +70,14 @@ module Datacite
       # @!parse PHYSICAL_OBJECT = PhysicalObject
       new :PHYSICAL_OBJECT, 'PhysicalObject'
 
+      # @!parse POSTER = Poster
+      new :POSTER, 'Poster'
+
       # @!parse PREPRINT = Preprint
       new :PREPRINT, 'Preprint'
+
+      # @!parse PRESENTATION = Presentation
+      new :PRESENTATION, 'Presentation'
 
       # @!parse PROJECT = Project
       new :PROJECT, 'Project'

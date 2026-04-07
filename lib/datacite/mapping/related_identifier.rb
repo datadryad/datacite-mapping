@@ -122,6 +122,9 @@ module Datacite
       # @!parse IS_TRANSLATION_OF = IsTranslationOf
       new :IS_TRANSLATION_OF, 'IsTranslationOf'
 
+      # @!parse OTHER = Other
+      new :OTHER, 'Other'
+
     end
 
     # Controlled list of related identifier types.
@@ -171,8 +174,14 @@ module Datacite
       # @!parse PURL = PURL
       new :PURL, 'PURL'
 
+      # @!parse RAID = RAiD
+      new :RAID, 'RAiD'
+
       # @!parse RRID = RRID
       new :RRID, 'RRID'
+
+      # @!parse SWHID = SWHID
+      new :SWHID, 'SWHID'
 
       # @!parse UPC = UPC
       new :UPC, 'UPC'
@@ -219,13 +228,15 @@ module Datacite
 
       # Initializes a new {RelatedIdentifier}.
       # @param relation_type [RelationType] the relationship of the {Resource} to the related resource. Cannot be nil.
+      # @param relation_type_information [String] additional information about the selected [RelationType], if appropriate.
       # @param value [String] the identifier value. Cannot be nil.
       # @param identifier_type [RelatedIdentifierType] the type of the related identifier. Cannot be nil.
       # @param related_metadata_scheme [String, nil] the name of the metadata scheme. Used only with `HasMetadata`/`IsMetadataFor`. Optional.
       # @param scheme_uri [URI, nil] the URI of the metadata scheme. Used only with `HasMetadata`/`IsMetadataFor`. Optional.
       # @param scheme_type [String, nil] the type of the metadata scheme. Used only with `HasMetadata`/`IsMetadataFor`. Optional.
-      def initialize(relation_type:, value:, identifier_type:, related_metadata_scheme: nil, scheme_uri: nil, scheme_type: nil)
+      def initialize(relation_type:, value:, identifier_type:, relation_type_information: nil, related_metadata_scheme: nil, scheme_uri: nil, scheme_type: nil)
         self.relation_type = relation_type
+        self.relation_type_information = relation_type_information
         self.value = value
         self.identifier_type = identifier_type
         self.related_metadata_scheme = related_metadata_scheme
@@ -256,6 +267,10 @@ module Datacite
       # @!attribute [rw] relation_type
       #   @return [RelationType] the relationship of the {Resource} to the related resource. Cannot be nil.
       typesafe_enum_node :relation_type, '@relationType', class: RelationType
+
+      # @!attribute [rw] relation_type_information
+      #   @return [String, nil] Additional information about the selected relationType, if appropriate. Recommended for use with the relationType Other.
+      text_node :relation_type_information, '@rrelationTypeInformation', default_value: nil
 
       # @!attribute [rw] value
       #   @return [String] the identifier value. Cannot be nil.
